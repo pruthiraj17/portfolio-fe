@@ -150,7 +150,7 @@ const ContactSection = () => {
 
                         <div className="mt-8">
                             <h4 className={`text-lg font-medium mb-3 ${darkMode ? 'text-gray-800' : 'text-white'
-                                }`}>Find Me</h4>
+                                }`}>Visit my social profiles</h4>
                             <div className="flex space-x-4">
                                 {socialLinks.map((link, index) => (
                                     <a

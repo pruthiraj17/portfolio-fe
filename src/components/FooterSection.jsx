@@ -13,10 +13,7 @@ const FooterSection = () => {
     }`}>
       <div className="container mx-auto px-4 text-center">
         <p className="mb-4">
-          &copy; {currentYear} <span className="font-semibold text-[#FEC544]">Pruthiraj Lenka</span>. All Rights Reserved.
-        </p>
-        <p className="text-gray-400 text-sm">
-          Designed with <span className="text-red-500">❤</span> using React and Tailwind CSS
+          &copy; {currentYear} <span className="text-gray-400 text-sm">Designed with <span className="text-red-500">❤</span> by</span> <span className="font-semibold text-[#FEC544]">Pruthiraj Lenka</span>. All Rights Reserved.
         </p>
       </div>
     </footer>
