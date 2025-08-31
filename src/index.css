@@ -1,0 +1,40 @@
+@import "tailwindcss";
+/* @tailwind base; */
+/* @tailwind components; */
+@tailwind utilities;
+
+/* Additional custom global styles can go here */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Default styling */
+body {
+  @apply bg-[#070E1B] text-white transition-colors duration-300;
+}
+
+/* Dark mode styling */
+.dark body {
+  @apply bg-white text-gray-900 transition-colors duration-300;
+}
+
+/* Common gradient backgrounds for sections */
+.gradient-light {
+  @apply bg-gradient-to-br from-gray-100 to-white;
+}
+
+.gradient-dark {
+  @apply bg-gradient-to-br from-[#070E1B] to-[#0A101E];
+}
+
+/* Animation for success message fade-in and fade-out */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-10px); }
+  5% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 4s ease-in-out forwards;
+}

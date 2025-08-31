@@ -1,0 +1,68 @@
+/* Global transition for all color changes */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Base styles that apply to both light and dark mode */
+body {
+  min-height: 100vh;
+}
+
+/* Smooth color transitions */
+.transition-theme {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Light mode styling (default) */
+:root {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F3F4F6 100%);
+  color-scheme: dark;
+}
+
+/* Dark mode styling */
+:root.dark {
+  background: linear-gradient(135deg, #070E1B 0%, #0A101E 100%);
+  color-scheme: light;
+}
+
+/* Responsive container */
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 640px) {
+  #root {
+    box-shadow: 0 8px 32px 0 rgba(60, 7, 83, 0.12);
+  }
+}
+
